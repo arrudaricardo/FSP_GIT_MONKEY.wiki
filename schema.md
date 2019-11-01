@@ -25,6 +25,8 @@
 * index on owner_id
 * owner_id references users
 * index on name
+* index on [:name, :owner_id], unique: true
+
 
 ## issues
 | colum Name  | datatype | details                       |
@@ -37,9 +39,11 @@
 | created_at | datetime | not null                       |
 | updated_at | datetime | not null                       |
 * index on repo_id
-* repo_id references repositories
+* repo_id references repositories 
 * index on author_id 
 * author_id references users
+* index on [:title, :repo_id], unique: true
+
 
 ## Comments
 | colum Name  | datatype | details                       |
