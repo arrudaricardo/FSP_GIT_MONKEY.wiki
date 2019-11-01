@@ -1,1 +1,1 @@
-MVP
+GitMonkey is a GitHub clone, web application version control using Git. Users would be able to create/delete/update their GIT file tree and display the files and version control information on the web.
