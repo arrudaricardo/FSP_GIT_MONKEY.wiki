@@ -1,6 +1,7 @@
-[MVP List](https://github.com/arrudaricardo/FSP_GIT/wiki/MVP)
-[Schema](https://github.com/arrudaricardo/FSP_GIT/wiki/Schema)
-[Sample State](https://github.com/arrudaricardo/FSP_GIT/wiki/samples-tate)
-[Frontend routes and components](https://github.com/arrudaricardo/FSP_GIT/wiki/frontend-routes)
-[Backend routes](https://github.com/arrudaricardo/FSP_GIT/wiki/backend-routes)
+### Full Stack Project - web-based Git-repository manager
+* [MVP List](https://github.com/arrudaricardo/FSP_GIT/wiki/MVP)
+* [Schema](https://github.com/arrudaricardo/FSP_GIT/wiki/Schema)
+* [Sample State](https://github.com/arrudaricardo/FSP_GIT/wiki/samples-tate)
+* [Frontend routes and components](https://github.com/arrudaricardo/FSP_GIT/wiki/frontend-routes)
+* [Backend routes](https://github.com/arrudaricardo/FSP_GIT/wiki/backend-routes)
 
