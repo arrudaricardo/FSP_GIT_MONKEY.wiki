@@ -13,3 +13,15 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+## repositories
+| columname  | datatype | details                        |   |
+|------------|----------|--------------------------------|---|
+| id         | integer  | not null, primary key          |   |
+| name       | string   | not null, indexed              |   |
+| owner_id   | integer  | not null, indexed, foreign key |   |
+| created_at | datetime | not null                       |   |
+| updated_at | datetime | not null                       |   |
+* index on owner_id
+* owner_id references users
+* index on name
