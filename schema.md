@@ -1,7 +1,7 @@
 # Database Schema
 
 ## users
-| colum name      | datatype | details                   |   
+| `colum name`    |`datatype`| `details`                 |   
 |-----------------|----------|---------------------------|
 | id              | integer  | not null, primary key     |   
 | email           | string   | not null, indexed, unique |   
@@ -15,7 +15,7 @@
 * index on session_token, unique: true
 
 ## repositories
-| columname  | datatype | details                        |   
+|`colum name`|`datatype`| `details`                      | 
 |------------|----------|--------------------------------|
 | id         | integer  | not null, primary key          |   
 | name       | string   | not null, indexed              |   
@@ -29,7 +29,7 @@
 
 
 ## issues
-| colum Name  | datatype | details                       |
+|`colum name`|`datatype`| `details`                      | 
 |------------|----------|--------------------------------|
 | id         | integer  | not null, primary key          |
 | repo_id    | integer  | not null, indexed, foreign key |
@@ -46,7 +46,7 @@
 
 
 ## Comments
-| colum Name  | datatype | details                       |
+|`colum name`|`datatype`| `details`                      | 
 |------------|----------|--------------------------------|
 | id         | integer  | not null, primary key          |
 | issue_id   | string   | not null, indexed, foreign key |
