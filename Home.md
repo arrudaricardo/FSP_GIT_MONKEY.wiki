@@ -1,4 +1,6 @@
 ### Full Stack Project - web-based Git-repository manager
+<a href="https://ibb.co/f97LSHw"><img src="https://i.ibb.co/f97LSHw/gitmonkeylogo.png" alt="gitmonkeylogo" border="0"></a>
+
 Welcome to GitMokey!
 
 
