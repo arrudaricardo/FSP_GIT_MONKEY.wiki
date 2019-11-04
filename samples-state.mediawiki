@@ -1,6 +1,6 @@
-`{
+{
   "entities": {
-    "respositories": {
+    "repositories": {
       1: {
         "id": 1,
         "name": "Agora",
@@ -74,4 +74,3 @@
   },
   "session": { "currentUserId": 25 }
 }
-`
