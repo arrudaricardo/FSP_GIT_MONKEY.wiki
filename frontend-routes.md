@@ -9,22 +9,22 @@ Our components are organized as follows:
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-* /
+* `/`
 * * Index
-* /login
+* `/login`
 * * SessionForm
-* /signup
+* `/signup`
 * * SessionForm
-* /:username
+* `/:username`
 * * Repositories
-* /profile
+* `/profile`
 * * UserProfile
-* /:username/:repository_name
+* `/:username/:repository_name`
 * * Repository
-* /:username/:repository_name/issue/:issue_title
+* `/:username/:repository_name/issue/:issue_title`
 * * Issues
-* /repo/new
+* `/repo/new`
 * * RepoForm
-* /:username/:repository_name/issue/new
+* `/:username/:repository_name/issue/new`
 * * IssueForm
 
