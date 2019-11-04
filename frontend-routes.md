@@ -1,4 +1,4 @@
-## Frontend Routes
+## Front-end Routes
 Our components are organized as follows:
 
 * Root
