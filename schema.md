@@ -53,7 +53,7 @@
 | id         | integer  | not null, primary key          |
 | issue_id   | string   | not null, indexed, foreign key |
 | user_id    | integer  | not null, indexed, foreign key |
-| body       | string   | no null                        |
+| body       | text     | no null                        |
 | created_at | datetime | not null                       |
 | updated_at | datetime | not null                       |
 * index on issue_id
