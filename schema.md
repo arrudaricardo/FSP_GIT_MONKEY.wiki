@@ -37,6 +37,7 @@
 | author_id  | integer  | not null, indexed, foreign key |
 | title      | text     | no null                        |
 | body       | text     | no null                        |
+| open       | boolean  | no null, default true          |
 | created_at | datetime | not null                       |
 | updated_at | datetime | not null                       |
 * index on repo_id
