@@ -21,6 +21,7 @@
 | id         | integer  | not null, primary key          |   
 | name       | string   | not null, indexed              |   
 | owner_id   | integer  | not null, indexed, foreign key |   
+| description| string   | not null                       |  
 | created_at | datetime | not null                       |   
 | updated_at | datetime | not null                       |   
 * index on owner_id
